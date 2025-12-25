@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Luis Bueno | Lubu Design Creative</title>
+
+  <!-- Google Fonts: Inter -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome para ícono de WhatsApp -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #f0f2f5;
+      color: #333;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+    }
+
+    .container {
+      max-width: 600px;
+      width: 100%;
+      text-align: center;
+    }
+
+    .card {
+      background: #f0f2f5;
+      border-radius: 24px;
+      padding: 3rem 2rem;
+      box-shadow:
+        12px 12px 24px #d1d5db,
+        -12px -12px 24px #ffffff;
+      margin-bottom: 3rem;
+    }
+
+    h1 {
+      font-weight: 700;
+      font-size: 2.2rem;
+      margin-bottom: 0.5rem;
+      color: #2d3748;
+    }
+
+    .company {
+      font-weight: 500;
+      font-size: 1.2rem;
+      color: #4a5568;
+      margin-bottom: 1.5rem;
+    }
+
+    .description {
+      font-weight: 300;
+      font-size: 1rem;
+      color: #666;
+      line-height: 1.6;
+      margin-bottom: 2rem;
+    }
+
+    .whatsapp-btn {
+      background: #f0f2f5;
+      border: none;
+      border-radius: 20px;
+      padding: 1rem 2rem;
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: #2563eb;
+      cursor: pointer;
+      box-shadow:
+        6px 6px 12px #d1d5db,
+        -6px -6px 12px #ffffff;
+      transition: all 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .whatsapp-btn:hover {
+      box-shadow:
+        4px 4px 8px #d1d5db,
+        -4px -4px 8px #ffffff;
+      transform: translateY(2px);
+    }
+
+    .whatsapp-btn:active {
+      box-shadow: inset 4px 4px 8px #d1d5db, inset -4px -4px 8px #ffffff;
+    }
+
+    .footer {
+      margin-top: auto;
+      font-size: 0.875rem;
+      color: #718096;
+      padding-top: 1rem;
+    }
+
+    @media (max-width: 600px) {
+      .card {
+        padding: 2rem 1.5rem;
+      }
+      h1 {
+        font-size: 1.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h1>Luis Bueno</h1>
+      <div class="company">Lubu Design Creative</div>
+      <p class="description">
+        Ofrecemos soporte técnico y desarrollo de aplicaciones móviles y web a la medida.
+        ¡Transformamos tus ideas en soluciones digitales reales!
+      </p>
+      <a
+        href="https://wa.me/522361079311?text=Hola,%20quiero%20conocer%20los%20servicios%20que%20tienes."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="whatsapp-btn"
+      >
+        <i class="fab fa-whatsapp"></i>
+        Contáctame por WhatsApp
+      </a>
+    </div>
+    <div class="footer">
+      &copy; 2025 Lubu Design Creative. Todos los derechos reservados.
+    </div>
+  </div>
+</body>
+</html>
